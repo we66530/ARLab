@@ -1,0 +1,3 @@
+SYNTHETIC SOFTWARE TEST ONLY. DEMO compound was evaluated in DEMO cells from DEMO species. The assay was DEMO signal. Arm A used 1 µM for 24 h. The endpoint was normalized signal: 1.4 arbitrary unit. Comparator was vehicle. This is not a real biological observation.
+
+SYNTHETIC SOFTWARE TEST ONLY. DEMO compound was evaluated in DEMO cells from DEMO species. The assay was DEMO signal. Arm B used 10 µM for 24 h. The endpoint was normalized signal: 2.1 arbitrary unit. Comparator was vehicle. This is not a real biological observation.

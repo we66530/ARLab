@@ -1,0 +1,10 @@
+ARLab v1.0 build validation
+Core suite: 40 passed (includes actual synthetic DCD worker subprocess).
+Inherited v0.8.14 MD suite: 29 passed.
+Inherited v0.7.9 agent suite: 7 passed.
+Total: 76 pytest cases passed in three separate suites.
+HTTP smoke: real localhost server, project creation, isolated synthetic snapshot, holdout metadata, manual virtual replay, result 2.1, report archive: PASS.
+Python 3.11 grammar check: PASS (development runtime Python 3.13.5).
+JavaScript syntax: PASS (Node 22.16.0).
+Bash launcher syntax: PASS.
+Actual OpenMM GPU, Vina, real Qwen, Europe PMC network, browser/WebGL: not tested in this runtime.

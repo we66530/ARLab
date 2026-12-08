@@ -1,0 +1,194 @@
+[
+  {
+    "category": "dose_response",
+    "fields": {
+      "compound": "DEMO compound",
+      "cell_type": "DEMO cells",
+      "species": "DEMO species",
+      "cell_source": "",
+      "culture": "",
+      "dose": "1",
+      "dose_unit": "µM",
+      "duration": "24",
+      "duration_unit": "h",
+      "vehicle": "",
+      "comparator": "vehicle",
+      "assay": "DEMO signal",
+      "arm": "Arm A",
+      "timepoint": "",
+      "endpoint": "normalized signal",
+      "gene": "",
+      "measurement_type": "",
+      "value": "1.4",
+      "unit": "arbitrary unit",
+      "n": "",
+      "uncertainty": "",
+      "uncertainty_type": "",
+      "direction": "",
+      "context": ""
+    },
+    "evidence": [
+      {
+        "field": "compound",
+        "block_id": "B0001",
+        "quote": "SYNTHETIC SOFTWARE TEST ONLY. DEMO compound was evaluated in DEMO cells from DEMO species. The assay was DEMO signal. Arm A used 1 µM for 24 h. The endpoint was normalized signal: 1.4 arbitrary unit. Comparator was vehicle. This is not a real biological observation."
+      },
+      {
+        "field": "cell_type",
+        "block_id": "B0001",
+        "quote": "SYNTHETIC SOFTWARE TEST ONLY. DEMO compound was evaluated in DEMO cells from DEMO species. The assay was DEMO signal. Arm A used 1 µM for 24 h. The endpoint was normalized signal: 1.4 arbitrary unit. Comparator was vehicle. This is not a real biological observation."
+      },
+      {
+        "field": "species",
+        "block_id": "B0001",
+        "quote": "SYNTHETIC SOFTWARE TEST ONLY. DEMO compound was evaluated in DEMO cells from DEMO species. The assay was DEMO signal. Arm A used 1 µM for 24 h. The endpoint was normalized signal: 1.4 arbitrary unit. Comparator was vehicle. This is not a real biological observation."
+      },
+      {
+        "field": "dose",
+        "block_id": "B0001",
+        "quote": "SYNTHETIC SOFTWARE TEST ONLY. DEMO compound was evaluated in DEMO cells from DEMO species. The assay was DEMO signal. Arm A used 1 µM for 24 h. The endpoint was normalized signal: 1.4 arbitrary unit. Comparator was vehicle. This is not a real biological observation."
+      },
+      {
+        "field": "dose_unit",
+        "block_id": "B0001",
+        "quote": "SYNTHETIC SOFTWARE TEST ONLY. DEMO compound was evaluated in DEMO cells from DEMO species. The assay was DEMO signal. Arm A used 1 µM for 24 h. The endpoint was normalized signal: 1.4 arbitrary unit. Comparator was vehicle. This is not a real biological observation."
+      },
+      {
+        "field": "duration",
+        "block_id": "B0001",
+        "quote": "SYNTHETIC SOFTWARE TEST ONLY. DEMO compound was evaluated in DEMO cells from DEMO species. The assay was DEMO signal. Arm A used 1 µM for 24 h. The endpoint was normalized signal: 1.4 arbitrary unit. Comparator was vehicle. This is not a real biological observation."
+      },
+      {
+        "field": "duration_unit",
+        "block_id": "B0001",
+        "quote": "SYNTHETIC SOFTWARE TEST ONLY. DEMO compound was evaluated in DEMO cells from DEMO species. The assay was DEMO signal. Arm A used 1 µM for 24 h. The endpoint was normalized signal: 1.4 arbitrary unit. Comparator was vehicle. This is not a real biological observation."
+      },
+      {
+        "field": "comparator",
+        "block_id": "B0001",
+        "quote": "SYNTHETIC SOFTWARE TEST ONLY. DEMO compound was evaluated in DEMO cells from DEMO species. The assay was DEMO signal. Arm A used 1 µM for 24 h. The endpoint was normalized signal: 1.4 arbitrary unit. Comparator was vehicle. This is not a real biological observation."
+      },
+      {
+        "field": "assay",
+        "block_id": "B0001",
+        "quote": "SYNTHETIC SOFTWARE TEST ONLY. DEMO compound was evaluated in DEMO cells from DEMO species. The assay was DEMO signal. Arm A used 1 µM for 24 h. The endpoint was normalized signal: 1.4 arbitrary unit. Comparator was vehicle. This is not a real biological observation."
+      },
+      {
+        "field": "arm",
+        "block_id": "B0001",
+        "quote": "SYNTHETIC SOFTWARE TEST ONLY. DEMO compound was evaluated in DEMO cells from DEMO species. The assay was DEMO signal. Arm A used 1 µM for 24 h. The endpoint was normalized signal: 1.4 arbitrary unit. Comparator was vehicle. This is not a real biological observation."
+      },
+      {
+        "field": "endpoint",
+        "block_id": "B0001",
+        "quote": "SYNTHETIC SOFTWARE TEST ONLY. DEMO compound was evaluated in DEMO cells from DEMO species. The assay was DEMO signal. Arm A used 1 µM for 24 h. The endpoint was normalized signal: 1.4 arbitrary unit. Comparator was vehicle. This is not a real biological observation."
+      },
+      {
+        "field": "value",
+        "block_id": "B0001",
+        "quote": "SYNTHETIC SOFTWARE TEST ONLY. DEMO compound was evaluated in DEMO cells from DEMO species. The assay was DEMO signal. Arm A used 1 µM for 24 h. The endpoint was normalized signal: 1.4 arbitrary unit. Comparator was vehicle. This is not a real biological observation."
+      },
+      {
+        "field": "unit",
+        "block_id": "B0001",
+        "quote": "SYNTHETIC SOFTWARE TEST ONLY. DEMO compound was evaluated in DEMO cells from DEMO species. The assay was DEMO signal. Arm A used 1 µM for 24 h. The endpoint was normalized signal: 1.4 arbitrary unit. Comparator was vehicle. This is not a real biological observation."
+      }
+    ]
+  },
+  {
+    "category": "dose_response",
+    "fields": {
+      "compound": "DEMO compound",
+      "cell_type": "DEMO cells",
+      "species": "DEMO species",
+      "cell_source": "",
+      "culture": "",
+      "dose": "10",
+      "dose_unit": "µM",
+      "duration": "24",
+      "duration_unit": "h",
+      "vehicle": "",
+      "comparator": "vehicle",
+      "assay": "DEMO signal",
+      "arm": "Arm B",
+      "timepoint": "",
+      "endpoint": "normalized signal",
+      "gene": "",
+      "measurement_type": "",
+      "value": "2.1",
+      "unit": "arbitrary unit",
+      "n": "",
+      "uncertainty": "",
+      "uncertainty_type": "",
+      "direction": "",
+      "context": ""
+    },
+    "evidence": [
+      {
+        "field": "compound",
+        "block_id": "B0002",
+        "quote": "SYNTHETIC SOFTWARE TEST ONLY. DEMO compound was evaluated in DEMO cells from DEMO species. The assay was DEMO signal. Arm B used 10 µM for 24 h. The endpoint was normalized signal: 2.1 arbitrary unit. Comparator was vehicle. This is not a real biological observation."
+      },
+      {
+        "field": "cell_type",
+        "block_id": "B0002",
+        "quote": "SYNTHETIC SOFTWARE TEST ONLY. DEMO compound was evaluated in DEMO cells from DEMO species. The assay was DEMO signal. Arm B used 10 µM for 24 h. The endpoint was normalized signal: 2.1 arbitrary unit. Comparator was vehicle. This is not a real biological observation."
+      },
+      {
+        "field": "species",
+        "block_id": "B0002",
+        "quote": "SYNTHETIC SOFTWARE TEST ONLY. DEMO compound was evaluated in DEMO cells from DEMO species. The assay was DEMO signal. Arm B used 10 µM for 24 h. The endpoint was normalized signal: 2.1 arbitrary unit. Comparator was vehicle. This is not a real biological observation."
+      },
+      {
+        "field": "dose",
+        "block_id": "B0002",
+        "quote": "SYNTHETIC SOFTWARE TEST ONLY. DEMO compound was evaluated in DEMO cells from DEMO species. The assay was DEMO signal. Arm B used 10 µM for 24 h. The endpoint was normalized signal: 2.1 arbitrary unit. Comparator was vehicle. This is not a real biological observation."
+      },
+      {
+        "field": "dose_unit",
+        "block_id": "B0002",
+        "quote": "SYNTHETIC SOFTWARE TEST ONLY. DEMO compound was evaluated in DEMO cells from DEMO species. The assay was DEMO signal. Arm B used 10 µM for 24 h. The endpoint was normalized signal: 2.1 arbitrary unit. Comparator was vehicle. This is not a real biological observation."
+      },
+      {
+        "field": "duration",
+        "block_id": "B0002",
+        "quote": "SYNTHETIC SOFTWARE TEST ONLY. DEMO compound was evaluated in DEMO cells from DEMO species. The assay was DEMO signal. Arm B used 10 µM for 24 h. The endpoint was normalized signal: 2.1 arbitrary unit. Comparator was vehicle. This is not a real biological observation."
+      },
+      {
+        "field": "duration_unit",
+        "block_id": "B0002",
+        "quote": "SYNTHETIC SOFTWARE TEST ONLY. DEMO compound was evaluated in DEMO cells from DEMO species. The assay was DEMO signal. Arm B used 10 µM for 24 h. The endpoint was normalized signal: 2.1 arbitrary unit. Comparator was vehicle. This is not a real biological observation."
+      },
+      {
+        "field": "comparator",
+        "block_id": "B0002",
+        "quote": "SYNTHETIC SOFTWARE TEST ONLY. DEMO compound was evaluated in DEMO cells from DEMO species. The assay was DEMO signal. Arm B used 10 µM for 24 h. The endpoint was normalized signal: 2.1 arbitrary unit. Comparator was vehicle. This is not a real biological observation."
+      },
+      {
+        "field": "assay",
+        "block_id": "B0002",
+        "quote": "SYNTHETIC SOFTWARE TEST ONLY. DEMO compound was evaluated in DEMO cells from DEMO species. The assay was DEMO signal. Arm B used 10 µM for 24 h. The endpoint was normalized signal: 2.1 arbitrary unit. Comparator was vehicle. This is not a real biological observation."
+      },
+      {
+        "field": "arm",
+        "block_id": "B0002",
+        "quote": "SYNTHETIC SOFTWARE TEST ONLY. DEMO compound was evaluated in DEMO cells from DEMO species. The assay was DEMO signal. Arm B used 10 µM for 24 h. The endpoint was normalized signal: 2.1 arbitrary unit. Comparator was vehicle. This is not a real biological observation."
+      },
+      {
+        "field": "endpoint",
+        "block_id": "B0002",
+        "quote": "SYNTHETIC SOFTWARE TEST ONLY. DEMO compound was evaluated in DEMO cells from DEMO species. The assay was DEMO signal. Arm B used 10 µM for 24 h. The endpoint was normalized signal: 2.1 arbitrary unit. Comparator was vehicle. This is not a real biological observation."
+      },
+      {
+        "field": "value",
+        "block_id": "B0002",
+        "quote": "SYNTHETIC SOFTWARE TEST ONLY. DEMO compound was evaluated in DEMO cells from DEMO species. The assay was DEMO signal. Arm B used 10 µM for 24 h. The endpoint was normalized signal: 2.1 arbitrary unit. Comparator was vehicle. This is not a real biological observation."
+      },
+      {
+        "field": "unit",
+        "block_id": "B0002",
+        "quote": "SYNTHETIC SOFTWARE TEST ONLY. DEMO compound was evaluated in DEMO cells from DEMO species. The assay was DEMO signal. Arm B used 10 µM for 24 h. The endpoint was normalized signal: 2.1 arbitrary unit. Comparator was vehicle. This is not a real biological observation."
+      }
+    ]
+  }
+]

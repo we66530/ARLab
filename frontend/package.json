@@ -1,0 +1,1 @@
+{"name":"arlab-integrated-3d","private":true,"version":"0.3.0","type":"module","scripts":{"dev":"vite","build":"vite build"},"dependencies":{"three":"^0.180.0"},"devDependencies":{"vite":"^7.0.0"}}

@@ -1,0 +1,7 @@
+pytest>=8,<10
+numpy>=1.26,<3
+pandas>=2,<4
+mdtraj>=1.10,<2
+rdkit>=2024.3
+gemmi>=0.6
+requests>=2.31,<3

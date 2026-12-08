@@ -1,0 +1,18 @@
+name: Software validation
+on: [push, pull_request]
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: pip install -r requirements-test.txt
+      - run: PYTEST_DISABLE_PLUGIN_AUTOLOAD=1 python -m pytest -q --ignore=adapters
+      - run: cd adapters/arlab_v0814 && PYTEST_DISABLE_PLUGIN_AUTOLOAD=1 python -m pytest -q
+      - run: cd adapters/arlab_v079 && PYTEST_DISABLE_PLUGIN_AUTOLOAD=1 python -m pytest -q test_agent.py
+      - run: bash install.sh

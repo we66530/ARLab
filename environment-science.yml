@@ -1,0 +1,21 @@
+name: arlab-science
+channels:
+  - conda-forge
+dependencies:
+  - python=3.11
+  - numpy
+  - pandas
+  - mdtraj
+  - rdkit
+  - gemmi
+  - requests
+  - pytest
+  - openmm
+  - pdbfixer
+  - openff-toolkit
+  - openmmforcefields
+  - ambertools
+  - vina
+  - meeko
+  - streamlit
+  - py3dmol
